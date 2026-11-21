@@ -120,3 +120,21 @@ minikube run as docker container , docker inside minikube to run our app contain
 -better to put service and deplyment related together in one file
 - template : configuation for pods .  because deplyment manage pods
 
+-namespaces virtual cluster   inside main cluster
+there is 4 namespces by default
+1-default
+2-kube-system
+3-kube public
+4-kube-node-lease
+
+
+
+
+-
+Feature	ExternalName	Ingress
+Purpose	DNS alias	HTTP/HTTPS routing
+Direction	Cluster to external hostname	External clients to cluster Services
+Routes traffic?	No	Yes
+Requires controller?	No	Yes
+Main use	Access external services by DNS alias	Expose applications externally
+
