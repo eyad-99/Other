@@ -1,0 +1,95 @@
+
+@if (!isLoggedIn) {
+  <div class="container">
+    <h2>{{ isRegister ? 'Register' : 'Login' }}</h2>
+
+    <form (ngSubmit)="submit()">
+      <input
+        type="email"
+        name="email"
+        placeholder="Email"
+        [(ngModel)]="email"
+        required
+      />
+
+      <input
+        type="password"
+        name="password"
+        placeholder="Password"
+        [(ngModel)]="password"
+        required
+      />
+
+      <button type="submit">
+        {{ isRegister ? 'Register' : 'Login' }}
+      </button>
+    </form>
+
+    <p>
+      {{ isRegister ? 'Already have an account?' : "Don't have an account?" }}
+
+      <a href="#" (click)="isRegister = !isRegister; message = ''; error = ''; $event.preventDefault()">
+        {{ isRegister ? 'Login' : 'Register' }}
+      </a>
+    </p>
+
+    <p class="success">{{ message }}</p>
+    <p class="error">{{ error }}</p>
+  </div>
+} @else {
+  <div class="container">
+    <h2>My Tasks</h2>
+
+    <button (click)="logout()">Logout</button>
+
+    <h3>Create Task</h3>
+    @if (notification) {
+  <div class="notification">
+    New notification: {{ notification }}
+  </div>
+}
+
+    <form (ngSubmit)="createTask()">
+      <input
+        name="title"
+        placeholder="Task title"
+        [(ngModel)]="title"
+        required
+      />
+
+      <input
+        name="description"
+        placeholder="Description"
+        [(ngModel)]="description"
+      />
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <hr />
+
+    <h3>My Tasks List</h3>
+
+    @for (task of tasks; track task.id) {
+      <div class="task">
+        <strong>{{ task.title }}</strong>
+
+        <p>{{ task.description }}</p>
+
+        <p>
+          Status: {{ task.isCompleted ? 'Completed' : 'Pending' }}
+        </p>
+
+        @if (!task.isCompleted) {
+          <button (click)="completeTask(task.id)">
+            Complete
+          </button>
+        }
+      </div>
+    } @empty {
+      <p>No tasks found.</p>
+    }
+
+    <p class="error">{{ error }}</p>
+  </div>
+}

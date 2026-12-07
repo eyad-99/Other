@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\test\\TaskManagement\\TaskService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\services\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\services\\rabbitpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\services\\outboxbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\services\\outboxbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\migrations\\20261207110553_addoutboxmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\migrations\\20261207110553_addoutboxmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\models\\outboxmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\models\\outboxmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\taskservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\taskservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\controllers\\rabbittestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\controllers\\rabbittestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\controllers\\grpctestcontrpller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\controllers\\grpctestcontrpller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\protos\\user.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\protos\\user.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\test\\TaskManagement\\TaskService\\TaskService\\Migrations\\20261204084533_InitialTasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskService\\Migrations\\20261204084533_InitialTasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|g:\\test\\taskmanagement\\taskservice\\taskservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADE64B1E-8404-4983-BA64-CE17E1EBB144}|TaskService\\TaskService.csproj|solutionrelative:taskservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OutboxMessage.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Models\\OutboxMessage.cs",
+              "RelativeDocumentMoniker": "TaskService\\Models\\OutboxMessage.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Models\\OutboxMessage.cs",
+              "RelativeToolTip": "TaskService\\Models\\OutboxMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:05:05.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RabbitPublisher.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Services\\RabbitPublisher.cs",
+              "RelativeDocumentMoniker": "TaskService\\Services\\RabbitPublisher.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Services\\RabbitPublisher.cs",
+              "RelativeToolTip": "TaskService\\Services\\RabbitPublisher.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:30:59.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskService",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\TaskService.csproj",
+              "RelativeDocumentMoniker": "TaskService\\TaskService.csproj",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\TaskService.csproj",
+              "RelativeToolTip": "TaskService\\TaskService.csproj",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswBsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-05T09:48:21.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "user.proto",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Protos\\user.proto",
+              "RelativeDocumentMoniker": "TaskService\\Protos\\user.proto",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Protos\\user.proto",
+              "RelativeToolTip": "TaskService\\Protos\\user.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-12-05T09:47:14.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "TaskService\\WeatherForecast.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\WeatherForecast.cs",
+              "RelativeToolTip": "TaskService\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:36:30.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Program.cs",
+              "RelativeDocumentMoniker": "TaskService\\Program.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Program.cs",
+              "RelativeToolTip": "TaskService\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwD4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:35:13.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskService\\Controllers\\TasksController.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskService\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:47:21.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OutboxBackgroundService.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Services\\OutboxBackgroundService.cs",
+              "RelativeDocumentMoniker": "TaskService\\Services\\OutboxBackgroundService.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Services\\OutboxBackgroundService.cs",
+              "RelativeToolTip": "TaskService\\Services\\OutboxBackgroundService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:13:48.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20261207110553_AddOutboxMessages.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Migrations\\20261207110553_AddOutboxMessages.cs",
+              "RelativeDocumentMoniker": "TaskService\\Migrations\\20261207110553_AddOutboxMessages.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Migrations\\20261207110553_AddOutboxMessages.cs",
+              "RelativeToolTip": "TaskService\\Migrations\\20261207110553_AddOutboxMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:05:53.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskService\\Properties\\launchSettings.json",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T07:09:49.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskDbContext.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Data\\TaskDbContext.cs",
+              "RelativeDocumentMoniker": "TaskService\\Data\\TaskDbContext.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Data\\TaskDbContext.cs",
+              "RelativeToolTip": "TaskService\\Data\\TaskDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:44:20.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskService\\Models\\TaskItem.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskService\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvw8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:42:33.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GrpcTestContrpller.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\GrpcTestContrpller.cs",
+              "RelativeDocumentMoniker": "TaskService\\Controllers\\GrpcTestContrpller.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\GrpcTestContrpller.cs",
+              "RelativeToolTip": "TaskService\\Controllers\\GrpcTestContrpller.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:51:20.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RabbitTestController.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\RabbitTestController.cs",
+              "RelativeDocumentMoniker": "TaskService\\Controllers\\RabbitTestController.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\RabbitTestController.cs",
+              "RelativeToolTip": "TaskService\\Controllers\\RabbitTestController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA8wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:26:47.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20261204084533_InitialTasks.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Migrations\\20261204084533_InitialTasks.cs",
+              "RelativeDocumentMoniker": "TaskService\\Migrations\\20261204084533_InitialTasks.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Migrations\\20261204084533_InitialTasks.cs",
+              "RelativeToolTip": "TaskService\\Migrations\\20261204084533_InitialTasks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:45:33.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "TaskService\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "TaskService\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:36:34.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\TaskService\\TaskService\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskService\\appsettings.json",
+              "ToolTip": "G:\\test\\TaskManagement\\TaskService\\TaskService\\appsettings.json",
+              "RelativeToolTip": "TaskService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T08:34:55.851Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

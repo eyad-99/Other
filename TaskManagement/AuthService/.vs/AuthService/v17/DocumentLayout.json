@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\test\\TaskManagement\\AuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\services\\taskcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\services\\taskcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\migrations\\20261207113422_addprocessedmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\migrations\\20261207113422_addprocessedmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\models\\processedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\processedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\controllers\\notificationtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\controllers\\notificationtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\services\\usergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\services\\usergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|g:\\test\\taskmanagement\\authservice\\authservice\\protos\\user.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6AC8DE1E-F414-4AB4-9B6C-9EE77D8C99AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\protos\\user.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20261207113422_AddProcessedMessages.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Migrations\\20261207113422_AddProcessedMessages.cs",
+              "RelativeDocumentMoniker": "AuthService\\Migrations\\20261207113422_AddProcessedMessages.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Migrations\\20261207113422_AddProcessedMessages.cs",
+              "RelativeToolTip": "AuthService\\Migrations\\20261207113422_AddProcessedMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:34:23.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcessedMessage.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Models\\ProcessedMessage.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\ProcessedMessage.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Models\\ProcessedMessage.cs",
+              "RelativeToolTip": "AuthService\\Models\\ProcessedMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:32:25.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "AuthService\\Data\\AuthDbContext.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "AuthService\\Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:31:59.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotificationTestController.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Controllers\\NotificationTestController.cs",
+              "RelativeDocumentMoniker": "AuthService\\Controllers\\NotificationTestController.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Controllers\\NotificationTestController.cs",
+              "RelativeToolTip": "AuthService\\Controllers\\NotificationTestController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:54:25.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "AuthService\\Hubs\\NotificationHub.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "AuthService\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:50:02.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskCreatedConsumer.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Services\\TaskCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "AuthService\\Services\\TaskCreatedConsumer.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Services\\TaskCreatedConsumer.cs",
+              "RelativeToolTip": "AuthService\\Services\\TaskCreatedConsumer.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:43:10.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthService\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAswFwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:00:35.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "user.proto",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Protos\\user.proto",
+              "RelativeDocumentMoniker": "AuthService\\Protos\\user.proto",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Protos\\user.proto",
+              "RelativeToolTip": "AuthService\\Protos\\user.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-12-05T09:47:22.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService\\Program.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Program.cs",
+              "RelativeToolTip": "AuthService\\Program.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAHsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:37:02.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserGrpcService.cs",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Services\\UserGrpcService.cs",
+              "RelativeDocumentMoniker": "AuthService\\Services\\UserGrpcService.cs",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\Services\\UserGrpcService.cs",
+              "RelativeToolTip": "AuthService\\Services\\UserGrpcService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:36:35.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService",
+              "DocumentMoniker": "G:\\test\\TaskManagement\\AuthService\\AuthService\\AuthService.csproj",
+              "RelativeDocumentMoniker": "AuthService\\AuthService.csproj",
+              "ToolTip": "G:\\test\\TaskManagement\\AuthService\\AuthService\\AuthService.csproj",
+              "RelativeToolTip": "AuthService\\AuthService.csproj",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-05T09:34:15.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

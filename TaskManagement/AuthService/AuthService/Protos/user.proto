@@ -1,0 +1,19 @@
+
+syntax = "proto3";
+
+option csharp_namespace = "AuthService.Protos";
+
+package users;
+
+service UserGrpc {
+    rpc GetUser (UserRequest) returns (UserResponse);
+}
+
+message UserRequest {
+    string user_id = 1;
+}
+
+message UserResponse {
+    string user_id = 1;
+    string email = 2;
+}

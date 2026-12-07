@@ -1,0 +1,68 @@
+task service solution http://localhost:5096/WeatherForecast
+auth service solution http://localhost:5027/WeatherForecast
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImJhYjU5Mzc3LWY5ZmUtNDJiMS04M2I5LTUxNGIyMDU4MTdjMCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6InRlc3RAZXhhbXBsZS5jb20iLCJleHAiOjE3OTYzNzgzOTcsImlzcyI6IkF1dGhTZXJ2aWNlIiwiYXVkIjoiVGFza01hbmFnZW1lbnQifQ.a4luCL8dDKV4E8pPdA273t7-7V27AMVeHeVdYhrCb6Y
+
+
+
+
+
+
+Project checklist
+0/12 completed
+
+
+
+Phase 1: Build the basic services
+[ ] Create AuthService with ASP.NET Identity and JWT.
+[ ] Create TaskService with task CRUD and SQL Server.
+[ ] Configure JWT validation in TaskService.
+
+
+Phase 2: Add communication
+[ ] Add gRPC between TaskService and AuthService.
+[ ] Add RabbitMQ publisher and consumer.
+[ ] Add SignalR notifications in AuthService.
+
+
+Phase 3: Add Redis and Angular
+[ ] Add Redis task-list caching.
+[ ] Build Angular login and register.
+[ ] Build task list and create task.
+[ ] Connect Angular to SignalR.
+
+
+Phase 4: Containerization and Kubernetes
+[ ] Create Dockerfiles for both .NET services.
+[ ] Build and run the two containers.
+[ ] Create Kubernetes Deployments and Services.
+[ ] Configure connections to local SQL Server, Redis and RabbitMQ.
+[ ] Run Angular locally and test the complete flow.
+
+Reset checklist
+
+
+
+
+Unlike REST, gRPC uses Protocol Buffers to serialize messages and HTTP/2 for communication.
+
+One important distinction:
+- user.proto defines the communication contract.
+- Grpc.Tools generates the C# client/server classes.
+- Grpc.Net.Client allows TaskService to call AuthService.
+- Grpc.AspNetCore allows AuthService to host gRPC methods.
+
+
+
+
+One important thing to remember
+Currently, we use:
+_hub.Clients.All.SendAsync(...)
+
+
+This sends notifications to every connected client, regardless of which user created the task.
+
+Later, we'll improve this to send notifications only to the relevant user using SignalR groups or user IDs.
+
+Also, our current database-save-then-publish flow has a reliability gap. We'll discuss the Outbox Pattern when we cover production reliability.

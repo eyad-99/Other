@@ -1,0 +1,48 @@
+
+.container {
+  width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 12px 0;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.task {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 5px;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+a {
+  cursor: pointer;
+}
+.notification {
+  background: #e0f2fe;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
